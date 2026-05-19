@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+env/
+
+# Java
+target/
+*.class
+*.jar
+.mtj.tmp/
+
+# Infrastructure/Docker
+.terraform/
+terraform.tfstate*
+.env
+
+# OS
+.DS_Store
+Thumbs.db
